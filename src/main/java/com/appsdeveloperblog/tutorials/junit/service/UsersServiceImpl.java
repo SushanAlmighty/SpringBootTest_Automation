@@ -50,9 +50,8 @@ public class UsersServiceImpl implements UsersService {
 
         UserEntity storedUserDetails = usersRepository.save(userEntity);
 
-        UserDto returnValue  = modelMapper.map(storedUserDetails, UserDto.class);
+        return modelMapper.map(storedUserDetails, UserDto.class);
 
-        return returnValue;
     }
 
     @Override

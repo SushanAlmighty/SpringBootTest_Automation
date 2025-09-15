@@ -1,12 +1,15 @@
 package com.appsdeveloperblog.tutorials.junit.io;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
+
+import java.io.Serial;
 import java.io.Serializable;
 
 @Entity
 @Table(name="users")
 public class UserEntity implements Serializable {
 
+    @Serial
     private static final long serialVersionUID = 5313493413859894403L;
 
     @Id
